@@ -1,0 +1,22 @@
+div {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+}
+
+#div1 {
+    border-left: solid blue 2px;
+    border-top: dashed green 2px;
+    border-right: dotted red 2px;
+    border-bottom: solid black 2px;
+}
+
+#div2 {
+    border: solid teal 2px;
+    border-radius: 10px;
+}
+
+#div3 {
+    box-shadow: -5px 5px 8px 0px grey;
+}
