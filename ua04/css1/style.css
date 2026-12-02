@@ -1,0 +1,76 @@
+#p1 {
+    font-style: italic;
+    text-align: right;
+}
+
+#p2 {
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+
+#p3 {
+    font-family: Verdana;
+    font-size: 120%;
+}
+
+#p4 {
+    font-weight: bold;
+    text-shadow: -3px 3px 3px #006400;
+}
+
+
+#buscadores {
+    background-color: #c6d591;
+}
+
+#redes-sociales {
+    background-color: #91d5c6;
+}
+
+#noticias {
+    background-color: #c691d5;
+}
+
+.fondo-rojo {
+    background-color: #8b0000;
+}
+
+.fondo-verde {
+    background-color: #006400;
+}
+
+.fondo-azul {
+    background-color: #00008b;
+}
+
+.tarjeta {
+    display: inline-block;
+    height: 200px;
+    width: 400px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.tarjeta-xs {
+    display: inline-block;
+    height: 50px;
+    width: 100px;
+}
+
+a {
+    color: white;
+}
+
+#redes-sociales > a {
+    display: block;
+}
+
+#noticias > a {
+    text-decoration: none;
+}
+
+#noticias > a:hover {
+    color: #00008b;
+    font-weight: bolder;
+    transition: 0.2s;
+}
