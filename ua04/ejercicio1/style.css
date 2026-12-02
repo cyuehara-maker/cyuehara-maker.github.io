@@ -19,7 +19,7 @@
 }
 
 div {
-    display: inline-block;
+    display: inline;
     height: 200px;
     width: 400px;
     border-radius: 10px;
@@ -43,8 +43,13 @@ a {
     width: 100px;
 }
 
+#div3 > a {
+    text-decoration: none;
+}
+
 #div3 > a:hover {
     color: black;
+    font-weight: bold;
 }
 
 .tarjeta {
