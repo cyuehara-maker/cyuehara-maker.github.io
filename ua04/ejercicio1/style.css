@@ -9,61 +9,68 @@
 }
 
 #p3 {
-    font-family: sans-serif;
+    font-family: Verdana;
     font-size: 120%;
 }
 
 #p4 {
     font-weight: bold;
-    text-shadow: -3px 3px 3px green;
+    text-shadow: -3px 3px 3px #006400;
 }
 
-div {
-    display: inline;
-    height: 200px;
-    width: 400px;
-    border-radius: 10px;
+
+#buscadores {
+    background-color: #c6d591;
 }
 
-#div1 {
-    background-color: #a8e777;
+#redes-sociales {
+    background-color: #91d5c6;
 }
 
-#div2 {
-    background-color: aquamarine;
+#noticias {
+    background-color: #c691d5;
 }
 
-#div3 {
-    background-color: violet;
+.fondo-rojo {
+    background-color: #8b0000;
 }
 
-a {
-    color: white;
-    height: 50px;
-    width: 100px;
+.fondo-verde {
+    background-color: #006400;
 }
 
-#div3 > a {
-    text-decoration: none;
-}
-
-#div3 > a:hover {
-    color: black;
-    font-weight: bold;
+.fondo-azul {
+    background-color: #00008b;
 }
 
 .tarjeta {
     display: inline-block;
+    height: 200px;
+    width: 400px;
+    border-radius: 10px;
+    vertical-align: top;
 }
 
-.background-rojo {
-    background-color: red;
+.tarjeta-xs {
+    display: inline-block;
+    height: 50px;
+    width: 100px;
 }
 
-.background-verde {
-    background-color: green;
+a {
+    color: white;
 }
 
-.background-azul {
-    background-color: blue;
+#redes-sociales > a {
+    display: block;
+}
+
+#noticias > a {
+    text-decoration: none;
+}
+
+#noticias > a:hover {
+    color: #00008b;
+    font-weight: bolder;
+    transition: 0.2s;
 }
