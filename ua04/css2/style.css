@@ -1,0 +1,22 @@
+div {
+    display: block;
+    width: 200px;
+    height: 200px;
+    border-width: 2px;
+    border-style: solid;
+}
+
+#bloque1 {
+    border-color: red;
+    
+}
+
+#bloque2 {
+    border-color: blue;
+
+}
+
+#bloque3 {
+    border-color: green;
+
+}
