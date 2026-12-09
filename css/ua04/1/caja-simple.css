@@ -1,0 +1,11 @@
+#contenedor {
+    margin: 10px;
+    background-color: #ffa797;
+    border: 1px solid black;
+    max-width: 500px;
+}
+
+#lorem {
+    margin: 20px;
+    padding: 10px;
+}
