@@ -1,0 +1,26 @@
+div {
+    display: block;
+    width: 200px;
+    height: 200px;
+    border-width: 2px;
+    border-style: solid;
+    background-image: url(image.jpg);
+}
+
+#bloque1 {
+    border-color: red;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#bloque2 {
+    border-color: blue;
+    background-repeat: repeat-x;
+    background-position-y: bottom;
+}
+
+#bloque3 {
+    border-color: green;
+    background-repeat: repeat-y;
+    background-position-x: right;
+}
