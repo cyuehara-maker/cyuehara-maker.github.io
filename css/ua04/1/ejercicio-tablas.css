@@ -1,32 +1,30 @@
 /* tabla html */
-#t1 {
+#t2 {
     width: 50%;
     align-content: center;
     margin-left: auto;
     margin-right: auto;
 }
 
-#t1 td {
+#t2 td {
     padding: 10px;
 }
 
-#t1,
-#t1 td {
-    border: 1px solid black;
+#t2, #t2 td {
+    border: 1px inset black;
 }
 
 /* tabla div */
-#t2 {
+#t3 {
     width: 50%;
     margin-left: auto;
     margin-right: auto;
-    border: 1px solid black;
-    justify-content: space-evenly;
+    border: 1px inset black;
 }
 
 .celda {
     display: inline-block;
-    border: 1px solid black;
+    border: 1px inset black;
     padding: 10px;
     margin: 2px;
     width: 30.2%;
