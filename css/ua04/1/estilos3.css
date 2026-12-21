@@ -1,0 +1,79 @@
+/* fondo y texto general */
+body {
+    margin: 0;
+    padding: 0 10%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #dfe;
+}
+
+/* cabecera en columna*/
+.cabecera-apilada {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+
+.cabecera-apilada > * {
+    margin: 1rem;
+}
+
+.enlaces-curso > a {
+    text-decoration: none;
+    color: #000;
+    margin-left: 6rem;
+    margin-right: 6rem;
+}
+
+.enlaces-curso > a:hover {
+    transition: 0.2s;
+    color: #161;
+}
+
+/* tarjeta de perfil y módulos */
+.tarjeta-alumno {
+    display: flex;
+    flex-direction: column;
+}
+
+.enlace-destacado {
+    background-color: #eff; 
+    text-align: center;
+    text-decoration: none;
+    box-shadow: -1px -1px #000 inset;
+    padding: 1rem;
+}
+
+.enlace-destacado:hover {
+    background-color: #dee; 
+    transition: 0.2s;
+    box-shadow: 1px 1px #000 inset;
+}
+
+.rejilla-modulos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.modulo {
+    margin: 1rem;
+    padding: 1rem;
+    background-color: #aea;
+    border-radius: 1rem;
+    border: 1px solid #000;
+    flex: 1 1 25%;
+}
+
+/* texto y pie de página */
+.descripcion {
+    font-style: italic;
+    color: #161;
+}
+
+.pie-izquierda {
+    padding: 1rem;
+    color: #fff;
+    text-align: end;
+    background-color: #181;
+}
